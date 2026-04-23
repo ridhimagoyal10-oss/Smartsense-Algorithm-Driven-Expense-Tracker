@@ -1,0 +1,38 @@
+[
+  {
+    "date": "2026-04-11",
+    "category": "Shopping",
+    "amount": 1300,
+    "id": "1775986947087"
+  },
+  {
+    "date": "2026-04-12",
+    "category": "Shopping",
+    "amount": 120.5,
+    "id": "1775988698797"
+  },
+  {
+    "date": "2026-04-15",
+    "category": "Food",
+    "amount": 45,
+    "id": "1775988698819"
+  },
+  {
+    "date": "2026-04-18",
+    "category": "Utilities",
+    "amount": 85,
+    "id": "1775988698837"
+  },
+  {
+    "id": "177691728557696",
+    "date": "2026-04-12",
+    "category": "Food",
+    "amount": 800
+  },
+  {
+    "id": "177691731979560",
+    "date": "2026-04-05",
+    "category": "Food",
+    "amount": 4000
+  }
+]
